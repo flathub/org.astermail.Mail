@@ -30,10 +30,9 @@ WORKDIR="$(mktemp -d -t aster-mail-flatpak-XXXXXX)"
 cd "$WORKDIR"
 python -m venv venv
 source ./venv/bin/activate
-pip install pipx
 # Using unofficial pypi distribution of the script to avoid setup using poetry
 pip install flatpak-cargo-generator
-pipx install git+https://github.com/flatpak/flatpak-builder-tools.git#subdirectory=node --force
+pip install "git+https://github.com/flatpak/flatpak-builder-tools.git#subdirectory=node"
 
 
 echo "Cloning into the repository"
