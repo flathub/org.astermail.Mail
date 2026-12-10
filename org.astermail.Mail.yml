@@ -42,8 +42,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/Aster-Privacy/Aster-Mail.git
-        tag: v1.4.97
-        commit: c9edfa46467ab2b33947cf7736879aaca9a33e03
+        tag: v1.5.0
+        commit: 30ae48a8a880e14d930ad9c301b4f7d0f4b19bf9
         x-checker-data:
           type: git
           is-main-source: true
